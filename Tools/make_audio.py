@@ -118,6 +118,22 @@ def chime():
     return s * fade
 
 
+def door_latch():
+    """A metal latch letting go: two quick clicks and a short creak."""
+    x = t(0.35)
+    click = lambda at: np.exp(-400 * np.clip(x - at, 0, None)) * (x >= at) * np.sin(2 * np.pi * 2600 * x)
+    creak = np.sin(2 * np.pi * (180 + 60 * np.sin(2 * np.pi * 7 * x)) * x) * np.exp(-6 * x) * 0.4
+    return click(0.0) + 0.7 * click(0.03) + creak
+
+
+def door_thud():
+    """A wooden door meeting its frame: a low thump with a little rattle."""
+    x = t(0.5)
+    thump = np.sin(2 * np.pi * (95 - 40 * x) * x) * np.exp(-11 * x)
+    rattle = rng.standard_normal(len(x)) * np.exp(-30 * x) * 0.3
+    return thump + rattle
+
+
 def main(out):
     os.makedirs(out, exist_ok=True)
     save(os.path.join(out, "Music.wav"), music(), -9)      # music mixed quieter than the effects
@@ -128,6 +144,8 @@ def main(out):
     save(os.path.join(out, "Lose.wav"), lose(), -3)
     save(os.path.join(out, "GuardHum.wav"), hum(), -4)
     save(os.path.join(out, "GoalChime.wav"), chime(), -4)
+    save(os.path.join(out, "DoorLatch.wav"), door_latch(), -6)
+    save(os.path.join(out, "DoorThud.wav"), door_thud(), -3)
 
 
 main(sys.argv[1] if len(sys.argv) > 1 else "Assets/Audio")
