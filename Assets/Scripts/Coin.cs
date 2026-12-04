@@ -1,13 +1,11 @@
 using UnityEngine;
 
+// The coin is only the pickup rule now; PickupSpin on it does the spin and the bob.
 public class Coin : MonoBehaviour
 {
     [SerializeField] int value = 1;
-    [SerializeField] float spinSpeed = 90f;
     [SerializeField] AudioClip chime;
     [SerializeField] GameObject sparkle;   // a particle burst that destroys itself (Stop Action: Destroy)
-
-    void Update() => transform.Rotate(0f, spinSpeed * Time.deltaTime, 0f, Space.World);
 
     void OnTriggerEnter(Collider other)
     {

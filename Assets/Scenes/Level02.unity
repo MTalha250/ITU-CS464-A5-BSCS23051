@@ -660,6 +660,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin
       objectReference: {fileID: 0}
+    - target: {fileID: 6404023736967777888, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
+      propertyPath: bobPhase
+      value: 1.1
+      objectReference: {fileID: 0}
     - target: {fileID: 8286535054571930139, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1773,6 +1777,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin
       objectReference: {fileID: 0}
+    - target: {fileID: 6404023736967777888, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
+      propertyPath: bobPhase
+      value: 4.4
+      objectReference: {fileID: 0}
     - target: {fileID: 8286535054571930139, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3
@@ -2081,6 +2089,10 @@ PrefabInstance:
     - target: {fileID: 320661814136776429, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
       propertyPath: m_Name
       value: Coin
+      objectReference: {fileID: 0}
+    - target: {fileID: 6404023736967777888, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
+      propertyPath: bobPhase
+      value: 3.3000002
       objectReference: {fileID: 0}
     - target: {fileID: 8286535054571930139, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3802,6 +3814,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Coin
       objectReference: {fileID: 0}
+    - target: {fileID: 6404023736967777888, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
+      propertyPath: bobPhase
+      value: 5.5
+      objectReference: {fileID: 0}
     - target: {fileID: 8286535054571930139, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.75
@@ -5151,6 +5167,10 @@ PrefabInstance:
     - target: {fileID: 320661814136776429, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
       propertyPath: m_Name
       value: Coin
+      objectReference: {fileID: 0}
+    - target: {fileID: 6404023736967777888, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
+      propertyPath: bobPhase
+      value: 2.2
       objectReference: {fileID: 0}
     - target: {fileID: 8286535054571930139, guid: e62c6089610e8476e8b3425c2dfbe34b, type: 3}
       propertyPath: m_LocalPosition.x

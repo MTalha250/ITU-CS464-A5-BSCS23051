@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8286535054571930139}
   - component: {fileID: 8627284492480087389}
   - component: {fileID: 5840873259780384424}
+  - component: {fileID: 6404023736967777888}
   m_Layer: 0
   m_Name: Coin
   m_TagString: Untagged
@@ -68,9 +69,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Coin
   value: 1
-  spinSpeed: 90
   chime: {fileID: 8300000, guid: 09cef15d8812143b78ec46ee35628b82, type: 3}
   sparkle: {fileID: 5959950825773283601, guid: d255ab1653d0d48468ab12c67d42044b, type: 3}
+--- !u!114 &6404023736967777888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320661814136776429}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edaf87166cb81480eb5713ca68f513a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickupSpin
+  degreesPerSecond: 90
+  bobHeight: 0.12
+  bobSpeed: 1.5
+  bobPhase: 0
+  visual: {fileID: 0}
 --- !u!1 &3961530799652961578
 GameObject:
   m_ObjectHideFlags: 0
