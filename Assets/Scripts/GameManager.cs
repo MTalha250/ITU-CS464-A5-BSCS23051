@@ -42,7 +42,7 @@ public class GameManager : MonoBehaviour
         if (boost == shownBoost) return;
         shownBoost = boost;
         boostPanel.SetActive(boost > 0);
-        boostText.text = $"Speed boost: {boost} s";
+        boostText.SetText("Speed boost: {0:0} s", (float)boost);
     }
 
     public void AddScore(int amount)
@@ -51,8 +51,9 @@ public class GameManager : MonoBehaviour
         UpdateScore();
     }
 
-    void UpdateScore() => scoreText.text = $"Coins: {score} / {targetScore}";
-    void UpdateLives() => livesText.text = $"Lives: {lives}";
+    // SetText with numbers builds the text in TMP's own buffer, so a pickup makes no new string.
+    void UpdateScore() => scoreText.SetText("Coins: {0:0} / {1:0}", (float)score, (float)targetScore);
+    void UpdateLives() => livesText.SetText("Lives: {0:0}", (float)lives);
 
     public void ReachGoal()
     {
